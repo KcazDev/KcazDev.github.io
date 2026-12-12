@@ -1,4 +1,10 @@
-"# KcazDev.github.io"
+# Zackery Lake — Portfolio
+
+Personal portfolio site for Zackery Lake, a Games, Interactive Media & Mobile (GIMM) student at Boise State University. It showcases AI/ML research, interactive projects, browser games and original artwork.
+
+**Live site:** https://kcazdev.github.io
+
+Built with HTML, CSS and JavaScript and hosted on GitHub Pages.
 
 ## Site organization
 
